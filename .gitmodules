@@ -1,0 +1,3 @@
+[submodule "lib/reactive"]
+	path = lib/reactive
+	url = https://github.com/Reactive-Network/reactive-lib-omni.git
